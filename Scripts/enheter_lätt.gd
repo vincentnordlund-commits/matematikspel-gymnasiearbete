@@ -109,7 +109,7 @@ func vikt() -> void:
 		number1 = randi_range(1, 100)
 		rätt_svar = number1 * enhet["faktor"] / enhet2["faktor"]
 		
-		if rätt_svar >= 1 and is_equal_approx(rätt_svar, round(rätt_svar)):
+		if rätt_svar >= 1 and rätt_svar < 10000 and is_equal_approx(rätt_svar, round(rätt_svar)):
 			rätt_svar = round(rätt_svar)
 			break
 	
