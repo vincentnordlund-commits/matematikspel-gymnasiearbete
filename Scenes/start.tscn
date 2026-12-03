@@ -77,24 +77,26 @@ texture_hover = ExtResource("4_o3wvq")
 stretch_mode = 3
 
 [node name="Fyra_Mellan" type="TextureButton" parent="Spel 1" unique_id=192504137]
+visible = false
 layout_mode = 0
 offset_left = -1.5258789e-05
 offset_top = 124.000015
 offset_right = 239.22998
 offset_bottom = 235.00002
 offset_transform_enabled = true
-offset_transform_position = Vector2(69.85, -77.58)
+offset_transform_position = Vector2(71, -77.58)
 texture_normal = ExtResource("3_rk01k")
 texture_hover = ExtResource("4_o3wvq")
 
 [node name="Fyra_Svår" type="TextureButton" parent="Spel 1" unique_id=1958101412]
+visible = false
 layout_mode = 1
 offset_left = -6.0
-offset_top = 246.0
-offset_right = 237.0
-offset_bottom = 355.0
+offset_top = 250.0
+offset_right = 234.0
+offset_bottom = 350.0
 offset_transform_enabled = true
-offset_transform_position = Vector2(0, -163.77)
+offset_transform_position = Vector2(7, -163.77)
 texture_normal = ExtResource("3_rk01k")
 texture_hover = ExtResource("4_o3wvq")
 stretch_mode = 5
